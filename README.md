@@ -70,3 +70,6 @@ composer install
 ```
 ## Button
 <a href="https://getbootstrap.com/" target="_blank">Bootstrap</a>
+
+## Badge
+[![app](https://img.shields.io/badge/PNC-web-green)](https://getbootstrap.com/)
